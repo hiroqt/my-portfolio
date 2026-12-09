@@ -9,17 +9,18 @@ export const experience = [
     story: 'Building web products, SaaS tools, and business websites—from discovery and database design to launch.',
   },
   {
+    period: 'Jul — Dec 2026',
+    organization: 'FlyRank',
+    role: 'Backend AI engineer intern',
+    note: 'Completed',
+    story: 'Engineered layered backend architectures and containerized REST APIs with Express and PostgreSQL to support AI-driven platform workflows.',
+  },
+  {
     period: '2026',
     organization: 'GEAMH Public Hospital',
     role: 'Full-stack developer intern',
     note: '486 hours',
     story: 'Built an AI-assisted patient queue with staff controls, ticket printing, and live waiting-room displays.',
-  },
-  {
-    period: '2026',
-    organization: 'FlyRank',
-    role: 'Backend AI engineer intern',
-    story: 'Engineered layered backend architectures and containerized REST APIs with Express and PostgreSQL to support AI-driven platform workflows.',
   },
   {
     period: '2025 — 26',

@@ -92,13 +92,14 @@ Arnel welcomes inquiries for full-time software engineering roles, contract work
     documentId: 'experience',
     title: 'FlyRank — Backend AI Engineer Intern',
     category: 'experience',
-    content: `FlyRank Backend AI Internship (2026):
-- Role: Backend AI Engineer Intern.
+    content: `FlyRank Backend AI Internship (July 1 – December 1, 2026, completed):
+- Role: Backend AI Engineer Intern in the FlyRank.ai Backend AI Engineering Internship Program (virtual).
+- Graduated from the program in December 2026 with a Certificate of Completion (ID FR-D11-8F586-8B533, issued December 1, 2026, verifiable at https://internship.flyrank.ai/verify), which cites excellence in technical competency, professional conduct, and collaborative contribution. The PDF is linked in the Certifications section.
 - Engineered layered backend architectures and containerized REST APIs using Node.js, Express, Docker, and PostgreSQL.
 - Implemented robust data contracts, strict input validation, database migrations, and persistent storage layers.
 - Collaborated on AI-assisted engineering workflows and service integrations.`,
-    keywords: ['flyrank', 'backend', 'ai engineer', 'intern', 'internship', 'express', 'postgresql', 'docker', 'node', 'api', 'layered architecture'],
-    metadata: { section: 'flyrank', period: '2026', techStack: ['Node.js', 'Express', 'PostgreSQL', 'Docker', 'REST API'] }
+    keywords: ['flyrank', 'backend', 'ai engineer', 'intern', 'internship', 'certificate', 'completion', 'graduated', 'certifications', 'credentials', 'express', 'postgresql', 'docker', 'node', 'api', 'layered architecture'],
+    metadata: { section: 'flyrank', period: 'Jul–Dec 2026', techStack: ['Node.js', 'Express', 'PostgreSQL', 'Docker', 'REST API'] }
   },
   {
     id: 'exp-hospital',

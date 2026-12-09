@@ -1296,7 +1296,7 @@ export function synthesizeDynamicResponse(
   // 6. AI Identity & Capabilities ("who are you", "what can you do", "help", "are you real", "what is yhelai")
   if (lower === 'what can you do' || lower === 'help' || lower === 'what are your capabilities' || lower === 'who created you' || lower === 'who made you' || lower === 'what is yhelai' || lower === 'what is jarvis') {
     return {
-      text: "I am **yhelAI**, an interactive AI assistant integrated into Arnel's portfolio. I can:\n\n- Walk you through Arnel's **projects, system architectures, and tech stack**\n- Navigate the portfolio and open live project showcases for you\n- Answer questions about his **experience, 14 verified credentials, and education**\n- Help you initiate contact or request a project consultation\n\nWhat would you like to explore first?"
+      text: "I am **yhelAI**, an interactive AI assistant integrated into Arnel's portfolio. I can:\n\n- Walk you through Arnel's **projects, system architectures, and tech stack**\n- Navigate the portfolio and open live project showcases for you\n- Answer questions about his **experience, 15 verified credentials, and education**\n- Help you initiate contact or request a project consultation\n\nWhat would you like to explore first?"
     };
   }
 
@@ -1523,7 +1523,7 @@ export function synthesizeDynamicResponse(
     };
 
     return {
-      text: "Arnel holds 14 verified professional credentials:\n\n- **NVIDIA Certificates of Competency (2)**: Building LLM Applications With Prompt Engineering (Nov 19, 2026) and Fundamentals of Deep Learning (Nov 18, 2026).\n- **Oracle Agentic AI Certified Foundations Associate**: verified Oracle badge.\n- **IBM AI Certifications (7 Badges)**: AI Foundations, Machine Learning, Deep Learning, and RAG Architecture.\n- **AWS Cloud Certifications (4 Badges)**: Advanced SQL & Database Design, Generative AI, S3 Object Storage, and Serverless Systems.\n\nUse the button below to view his learning credentials.",
+      text: "Arnel holds 15 verified professional credentials:\n\n- **FlyRank Certificate of Completion**: Backend AI Engineering Internship Program (Jul 1 – Dec 1, 2026).\n- **NVIDIA Certificates of Competency (2)**: Building LLM Applications With Prompt Engineering (Nov 19, 2026) and Fundamentals of Deep Learning (Nov 18, 2026).\n- **Oracle Agentic AI Certified Foundations Associate**: verified Oracle badge.\n- **IBM AI Certifications (7 Badges)**: AI Foundations, Machine Learning, Deep Learning, and RAG Architecture.\n- **AWS Cloud Certifications (4 Badges)**: Advanced SQL & Database Design, Generative AI, S3 Object Storage, and Serverless Systems.\n\nUse the button below to view his learning credentials.",
       action
     };
   }

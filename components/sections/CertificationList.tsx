@@ -15,6 +15,14 @@ type Credential = {
 // Newest first.
 export const credentials: Credential[] = [
   {
+    issuer: 'FlyRank',
+    title: 'Backend AI Engineering Internship',
+    detail: 'Certificate of completion · Jul – Dec 2026',
+    issued: 'Dec 2026',
+    href: '/certs/flyrank-backend-ai-engineering-completion.pdf',
+    linkPurpose: 'open the certificate PDF',
+  },
+  {
     issuer: 'NVIDIA',
     title: 'Building LLM Applications With Prompt Engineering',
     detail: 'Certificate of competency · NVIDIA Developer bootcamp',
